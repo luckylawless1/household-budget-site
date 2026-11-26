@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKita — Anggaran Rumah Tangga Keluarga Santoso</title>
+<meta name="description" content="DompetKita: situs anggaran rumah tangga untuk Keluarga Santoso — dasbor bulanan, transaksi, anggaran per kategori, target tabungan, dan laporan pengeluaran November 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">Rp</div>
+      <div>
+        <div class="brand-name">DompetKita</div>
+        <div class="brand-tag">Anggaran rumah tangga Keluarga Santoso · 4 anggota keluarga</div>
+      </div>
+    </div>
+    <div class="month-chip" id="month-chip">November 2026</div>
+  </div>
+  <nav class="nav" aria-label="Navigasi utama">
+    <a href="#/" data-route="">Dasbor</a>
+    <a href="#/transactions" data-route="transactions">Transaksi</a>
+    <a href="#/budget" data-route="budget">Anggaran</a>
+    <a href="#/goals" data-route="goals">Target Tabungan</a>
+    <a href="#/reports" data-route="reports">Laporan</a>
+    <a href="#/about" data-route="about">Cara Kerja</a>
+  </nav>
+</header>
+<main class="wrap" id="app" aria-live="polite"></main>
+<footer class="footer">
+  DompetKita — dibuat untuk Keluarga Santoso, November 2026. Semua angka dalam rupiah (IDR).
+  Data tersimpan di peramban Anda sendiri; tidak ada data yang dikirim ke mana pun.
+  <br><a href="#/about">Cara kerja situs ini</a>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
